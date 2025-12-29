@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -60,3 +61,6 @@ my-app
 └─ vite.config.js
 
 ```
+=======
+# Bareera-HR-Module-Application
+>>>>>>> a4a09a324aac5eda201ac46283bd6f3e98ab8ce3
